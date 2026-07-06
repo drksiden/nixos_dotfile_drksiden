@@ -2,21 +2,21 @@
 
 function M.setup()
   require('base16-colorscheme').setup({
-    base00 = '#121318',
-    base01 = '#1e1f25',
-    base02 = '#282a2f',
-    base03 = '#8f9099',
-    base04 = '#c5c6d0',
-    base05 = '#e2e2e9',
-    base06 = '#e2e2e9',
-    base07 = '#e2e2e9',
+    base00 = '#101418',
+    base01 = '#1c2024',
+    base02 = '#272a2f',
+    base03 = '#8c9198',
+    base04 = '#c2c7cf',
+    base05 = '#e0e2e8',
+    base06 = '#e0e2e8',
+    base07 = '#e0e2e8',
     base08 = '#ffb4ab',
-    base09 = '#dfbbde',
-    base0A = '#bfc6dc',
-    base0B = '#afc6ff',
-    base0C = '#dfbbde',
-    base0D = '#afc6ff',
-    base0E = '#bfc6dc',
+    base09 = '#d3bfe6',
+    base0A = '#b9c8da',
+    base0B = '#9bcbfa',
+    base0C = '#d3bfe6',
+    base0D = '#9bcbfa',
+    base0E = '#b9c8da',
     base0F = '#93000a',
   })
 
@@ -24,18 +24,18 @@ function M.setup()
     vim.api.nvim_set_hl(0, group, opts)
   end
 
-  hi('TelescopeNormal',         { fg = '#e2e2e9',          bg = '#121318' })
-  hi('TelescopeBorder',         { fg = '#8f9099',             bg = '#121318' })
-  hi('TelescopePromptNormal',   { fg = '#e2e2e9',          bg = '#121318' })
-  hi('TelescopePromptBorder',   { fg = '#8f9099',             bg = '#121318' })
-  hi('TelescopePromptPrefix',   { fg = '#afc6ff',             bg = '#121318' })
-  hi('TelescopePromptCounter',  { fg = '#c5c6d0',  bg = '#121318' })
-  hi('TelescopePromptTitle',    { fg = '#121318',             bg = '#afc6ff' })
-  hi('TelescopePreviewTitle',   { fg = '#121318',             bg = '#bfc6dc' })
-  hi('TelescopeResultsTitle',   { fg = '#121318',             bg = '#dfbbde' })
-  hi('TelescopeSelection',      { fg = '#e2e2e9',          bg = '#282a2f' })
-  hi('TelescopeSelectionCaret', { fg = '#afc6ff',             bg = '#282a2f' })
-  hi('TelescopeMatching',       { fg = '#afc6ff',             bold = true })
+  hi('TelescopeNormal',         { fg = '#e0e2e8',          bg = '#101418' })
+  hi('TelescopeBorder',         { fg = '#8c9198',             bg = '#101418' })
+  hi('TelescopePromptNormal',   { fg = '#e0e2e8',          bg = '#101418' })
+  hi('TelescopePromptBorder',   { fg = '#8c9198',             bg = '#101418' })
+  hi('TelescopePromptPrefix',   { fg = '#9bcbfa',             bg = '#101418' })
+  hi('TelescopePromptCounter',  { fg = '#c2c7cf',  bg = '#101418' })
+  hi('TelescopePromptTitle',    { fg = '#101418',             bg = '#9bcbfa' })
+  hi('TelescopePreviewTitle',   { fg = '#101418',             bg = '#b9c8da' })
+  hi('TelescopeResultsTitle',   { fg = '#101418',             bg = '#d3bfe6' })
+  hi('TelescopeSelection',      { fg = '#e0e2e8',          bg = '#272a2f' })
+  hi('TelescopeSelectionCaret', { fg = '#9bcbfa',             bg = '#272a2f' })
+  hi('TelescopeMatching',       { fg = '#9bcbfa',             bold = true })
 end
 
  -- Register a signal handler for SIGUSR1 (matugen updates)

@@ -41,6 +41,7 @@
 
     new_is_master=0
     smartgaps=1
+    borderpx=2
 
     animations=1
     animation_type_open=slide
@@ -49,7 +50,9 @@
 
     tap_to_click=1
     disable_while_typing=1
-    natural_scroll=1
+    trackpad_natural_scrolling=0
+
+    mouse_natural_scrolling=0
 
     tagrule=id:1,layout_name:scroller
     tagrule=id:2,layout_name:scroller

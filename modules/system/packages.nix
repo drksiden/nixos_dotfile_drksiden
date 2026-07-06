@@ -30,6 +30,7 @@
     nautilus
     sushi
     gnome-tweaks
+    codex
   ];
 
   fonts.packages = with pkgs; [
