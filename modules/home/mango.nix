@@ -12,6 +12,20 @@
     blur_params_saturation=1.0
     layer_animations=0
 
+    tag_animation_direction=0
+    animation_duration_tag=350
+    
+    scroller_structs=20
+    scroller_default_proportion=0.85
+    scroller_default_proportion_single=1.0
+    scroller_focus_center=1
+    scroller_prefer_center=1
+    edge_scroller_pointer_focus=1
+    scroller_proportion_preset=0.5,0.85,1.0
+    
+    bind=ALT,e,set_proportion,1.0
+    bind=ALT,x,switch_proportion_preset,
+
     shadows=1
     layer_shadows=0
     shadow_only_floating=0
