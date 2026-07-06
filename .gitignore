@@ -1,0 +1,17 @@
+# Nix build outputs
+  result
+  result-*
+
+  # Editor/OS junk
+  .DS_Store
+  *.swp
+  *.swo
+  *~
+
+  # Local env/secrets
+  .env
+  .env.*
+  !.env.example
+
+  # Direnv
+  .direnv/
