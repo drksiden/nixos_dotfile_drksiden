@@ -47,6 +47,10 @@
     animation_type_move=slide
     animation_duration_move=200
 
+    tap_to_click=1
+    disable_while_typing=1
+    natural_scroll=1
+
     tagrule=id:1,layout_name:scroller
     tagrule=id:2,layout_name:scroller
     tagrule=id:3,layout_name:scroller
@@ -167,6 +171,11 @@
     bind=NONE,XF86AudioMute,spawn,noctalia msg volume-mute
     bind=NONE,XF86MonBrightnessUp,spawn,noctalia msg brightness-up
     bind=NONE,XF86MonBrightnessDown,spawn,noctalia msg brightness-down
+    bind=NONE,XF86AudioMicMute,spawn,wpctl set-mute @DEFAULT_SOURCE@ toggle
+    bind=NONE,XF86WLAN,spawn,nmcli radio wifi toggle
+    bind=NONE,XF86Search,spawn,noctalia msg panel-toggle launcher
+    bind=NONE,XF86Explorer,spawn,pcmanfm
+    bind=NONE,XF86Tools,spawn,noctalia msg settings-toggle
 
     exec-once=noctalia
   '';
