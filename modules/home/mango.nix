@@ -79,12 +79,11 @@
     bind=SUPER,q,killclient,
     bind=SUPER,n,switch_layout,
     bind=SUPER,b,spawn,zen-beta
-    bind=SUPER,e,spawn,pcmanfm
+    bind=SUPER,e,spawn,nautilus
 
     # === Приложения / скриншоты ===
-    bind=SUPER,d,spawn,noctalia msg panel-toggle launcher
-    bind=SUPER,s,spawn,grim -g "$(slurp)" ~/Pictures/shot-$(date +%s).png
-    bind=SUPER+SHIFT,s,spawn,grim ~/Pictures/shot-$(date +%s).png
+    bind=NONE,Print,spawn,noctalia msg screenshot-region
+    bind=SUPER,Print,spawn,noctalia msg screenshot-fullscreen
 
     # === Фокус между окнами / overview ===
     bind=SUPER,Tab,focusstack,next

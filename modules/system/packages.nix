@@ -24,10 +24,12 @@
     grim
     slurp
     swaybg
-    pcmanfm
     gvfs
     spotify
     libinput
+    nautilus
+    sushi
+    gnome-tweaks
   ];
 
   fonts.packages = with pkgs; [

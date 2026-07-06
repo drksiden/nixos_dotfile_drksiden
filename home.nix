@@ -11,6 +11,7 @@
     ./modules/home/noctalia.nix
     ./modules/home/browsers.nix
     ./modules/home/git.nix
+    ./modules/home/dev.nix
   ];
 
   home.username = "drksiden";
