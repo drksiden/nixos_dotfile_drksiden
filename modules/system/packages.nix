@@ -26,6 +26,7 @@
     swaybg
     pcmanfm
     gvfs
+    spotify
   ];
 
   fonts.packages = with pkgs; [
