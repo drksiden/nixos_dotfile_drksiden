@@ -4,11 +4,11 @@
     blur=1
     blur_layer=0
     blur_optimized=1
-    blur_params_num_passes=2
-    blur_params_radius=5
-    blur_params_noise=0.02
-    blur_params_brightness=0.9
-    blur_params_contrast=0.9
+    blur_params_num_passes=3
+    blur_params_radius=8
+    blur_params_noise=0.01
+    blur_params_brightness=0.95
+    blur_params_contrast=1.0
     blur_params_saturation=1.0
     layer_animations=0
 
