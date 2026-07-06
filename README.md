@@ -1,6 +1,6 @@
 # nixos-dotfiles
 
-[Русская версия](README.md)
+[Русская версия](README.ru.md)
 
 Personal NixOS flake for a Wayland desktop built around
 [mangowc](https://github.com/DreamMaoMao/mangowc), Noctalia Shell, Home Manager,

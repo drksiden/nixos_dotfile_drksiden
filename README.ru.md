@@ -1,6 +1,6 @@
 # nixos-dotfiles
 
-[English version](README.en.md)
+[English version](README.md)
 
 Персональный NixOS flake для рабочего Wayland-окружения на
 [mangowc](https://github.com/DreamMaoMao/mangowc), Noctalia Shell, Home Manager,
