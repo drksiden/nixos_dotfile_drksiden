@@ -27,6 +27,7 @@
     pcmanfm
     gvfs
     spotify
+    libinput
   ];
 
   fonts.packages = with pkgs; [
