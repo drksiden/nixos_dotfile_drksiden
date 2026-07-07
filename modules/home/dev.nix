@@ -12,5 +12,6 @@
     rust-analyzer
     typescript-language-server
     prettier
+    ruff
   ];
 }
