@@ -31,6 +31,14 @@
     sushi
     gnome-tweaks
     codex
+    dust
+    yazi
+    bat
+    eza
+    zoxide
+    delta
+    tldr
+    lazygit
   ];
 
   fonts.packages = with pkgs; [

@@ -8,6 +8,7 @@
     ../../modules/system/users.nix
     ../../modules/system/packages.nix
     ../../modules/system/nix.nix
+    ../../modules/system/nix-ld.nix
   ];
 
   boot.loader.systemd-boot.enable = true;
