@@ -10,11 +10,16 @@
     blur_params_brightness=0.95
     blur_params_contrast=1.0
     blur_params_saturation=1.0
-    layer_animations=0
+    layer_animations=1
+
+    cursor_theme=Adwaita
+
+    focused_opacity=0.85
+    unfocused_opacity=0.75
 
     tag_animation_direction=0
     animation_duration_tag=350
-    
+
     scroller_structs=20
     scroller_default_proportion=0.85
     scroller_default_proportion_single=1.0
@@ -22,7 +27,7 @@
     scroller_prefer_center=1
     edge_scroller_pointer_focus=1
     scroller_proportion_preset=0.5,0.85,1.0
-    
+
     bind=ALT,e,set_proportion,1.0
     bind=ALT,x,switch_proportion_preset,
 
@@ -44,9 +49,10 @@
     borderpx=2
 
     animations=1
-    animation_type_open=slide
-    animation_type_move=slide
-    animation_duration_move=200
+    animation_type_open=zoom
+    animation_type_close=slide
+    layer_animation_type_open=slide
+    layer_animation_type_close=slide
 
     tap_to_click=1
     disable_while_typing=1
@@ -69,7 +75,7 @@
     gesturebind=none,right,3,focusdir,right
     gesturebind=none,up,3,focusdir,up
     gesturebind=none,down,3,focusdir,down
-    
+
     gesturebind=none,left,4,viewtoleft_have_client
     gesturebind=none,right,4,viewtoright_have_client
     gesturebind=none,up,4,toggleoverview
@@ -138,8 +144,8 @@
     bind=SUPER+CTRL+SHIFT,Right,tagmon,right
 
     # === Состояния окна ===
-    bind=SUPER,f,togglefullscreen,
-    bind=SUPER+SHIFT,f,togglemaximizescreen,
+    bind=SUPER,f,togglemaximizescreen,
+    bind=SUPER+SHIFT,f,togglefullscreen,
     bind=SUPER+SHIFT,space,togglefloating,
     bind=SUPER,g,toggleglobal,
     bind=SUPER,i,minimized,

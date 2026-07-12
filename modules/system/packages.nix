@@ -39,6 +39,17 @@
     delta
     tldr
     lazygit
+    image-roll
+    mangowc
+    wakatime-cli
+
+    # dev
+    zig
+    rustc
+    cargo # Менеджер пакетов для Rust
+    go
+    python3 # По умолчанию ставит стабильную версию Python 3
+    dart
   ];
 
   fonts.packages = with pkgs; [
